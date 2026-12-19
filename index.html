@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Khushali — From Your Noddy 💙</title>
+<style>
+:root{--blue:#159bd7;--deep:#0876b5;--pale:#e9f8ff;--pink:#ff7da8;--ink:#25445a}
+*{box-sizing:border-box} body{margin:0;font-family: "Trebuchet MS",Arial,sans-serif;color:var(--ink);background:linear-gradient(145deg,#dff6ff,#fff0f6);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#159bd7 1.5px,transparent 1.5px);background-size:28px 28px}
+.wrap{width:min(900px,92%);margin:26px auto 50px;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px;color:#0876b5;font-weight:800}
+.pill{background:white;border:2px solid #b8eaff;border-radius:30px;padding:8px 13px;font-size:.82rem}
+.card{background:#ffffffed;border:3px solid #b8eaff;border-radius:28px;padding:clamp(22px,5vw,48px);box-shadow:0 16px 45px #167aa51c;text-align:center;min-height:520px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.screen{display:none;width:100%;animation:up .45s ease}.screen.active{display:block}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(2rem,6vw,3.5rem);color:#0876b5;margin:12px 0}h2{color:#0876b5;font-size:clamp(1.55rem,4vw,2.2rem);margin:8px 0 18px}
+p{font-size:1.08rem;line-height:1.8;max-width:660px;margin:12px auto}
+.mascot{width:118px;height:118px;margin:0 auto 12px;border-radius:50%;background:#159bd7;border:7px solid white;box-shadow:0 0 0 4px #9bdfff;position:relative}
+.mascot:before{content:"";position:absolute;width:70px;height:59px;background:white;border-radius:50%;left:17px;top:30px}
+.mascot:after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:#e84d66;left:45px;top:72px;box-shadow:-21px -16px 0 -4px #25445a,21px -16px 0 -4px #25445a}
+.bell{position:absolute;z-index:2;bottom:13px;left:44px;width:25px;height:13px;border-radius:50%;background:#ffcf4a;border:2px solid #d89b19}
+button{border:0;border-radius:30px;background:var(--blue);color:white;padding:14px 24px;font-size:1rem;font-weight:800;cursor:pointer;margin:10px 5px;box-shadow:0 5px 0 var(--deep);transition:.15s}
+button:hover{transform:translateY(-2px)}button.secondary{background:#ff83a9;box-shadow:0 5px 0 #dc5e88}
+.small{font-size:.9rem;color:#628197}.heart{color:#ff6797}.letter{background:#fff9fc;border:2px dashed #ffc1d5;border-radius:20px;padding:22px;text-align:left;max-width:680px;margin:18px auto}.letter p{margin:9px 0;font-size:1rem}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px auto;max-width:680px}
+.photo{aspect-ratio:1/1;border:2px dashed #8ed7f5;border-radius:18px;overflow:hidden;background:#f2fbff;display:grid;place-items:center;color:#6a9ab0;font-size:.9rem}
+.photo img{width:100%;height:100%;object-fit:cover}
+input[type=file]{display:none}.upload{display:inline-block;background:#e6f8ff;color:#0876b5;border:2px solid #9bdfff;padding:12px 18px;border-radius:25px;font-weight:800;cursor:pointer}
+.final{font-size:1.25rem;color:#0876b5;font-weight:800}
+footer{padding:18px;text-align:center;color:#6c91a4;font-size:.85rem}
+.progress{height:7px;background:#d7f2ff;border-radius:20px;overflow:hidden;margin:0 0 18px}.bar{height:100%;width:20%;background:#159bd7;transition:width .3s}
+@media(max-width:520px){.card{min-height:560px}.top{font-size:.85rem}.mascot{width:100px;height:100px}.mascot:before{left:10px;top:24px}.mascot:after{left:38px;top:65px}.bell{left:37px;bottom:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>💙 A little website, made with love</span><span class="pill">For Khushali</span></div>
+  <div class="progress"><div class="bar" id="bar"></div></div>
+  <main class="card">
+    <section class="screen active">
+      <div class="mascot"><span class="bell"></span></div>
+      <div class="pill">A special message for my Bubu</div>
+      <h1>Hey, Khushali… 💙</h1>
+      <p>My Dora, my Bubu, my little hippo motki… I made this little place just for you.</p>
+      <p>Before anything else, will you give your Noddy a few moments to say what is in his heart?</p>
+      <button onclick="go(1)">Open your surprise ✨</button>
+      <p class="small">Take your time. There's no pressure. Just my honest words.</p>
+    </section>
+    <section class="screen">
+      <h2>First, I am truly sorry. 🥺</h2>
+      <div class="letter">
+        <p>I'm sorry for the way I behaved with you over the last few days and for the times my words may have hurt you. You didn't deserve that.</p>
+        <p>We were talking through messages, and sometimes a text doesn't carry the tone or feeling we meant. When one of us went offline, the other could understand the silence or the words differently. I think our misunderstandings grew because we couldn't hear each other's voice or explain things properly.</p>
+        <p>I was scared of losing you, and I overreacted. That explains what was going on inside me, but it doesn't excuse how I behaved. I should have communicated calmly instead of letting fear speak for me.</p>
+        <p>I never wanted to hurt you, Bubu. I'm sorry, and I will try to handle things better next time.</p>
+      </div>
+      <button onclick="go(2)">There's more I want you to know →</button>
+    </section>
+    <section class="screen">
+      <h2>You matter so much to me. 💗</h2>
+      <p>You are my first priority, and I want you to feel safe, respected, heard and happy with me.</p>
+      <p>I care about you deeply. I don't want arguments or misunderstandings to make you doubt how much you mean to me. I want to stand by you, support you, and show you through my actions—not just words—that you can count on me.</p>
+      <p>I don't want to lose what we have. I want to keep choosing us, while also giving you the space and respect you need.</p>
+      <div class="letter"><p><b>My promise:</b> I'll ask instead of assuming, listen instead of reacting, and talk things through with you when something feels wrong. Let's not let a message or a misunderstanding speak louder than our care for each other.</p></div>
+      <button onclick="go(3)">A little trip down our memories 📸</button>
+    </section>
+    <section class="screen">
+      <h2>Our little memories 📷</h2>
+      <p>One special memory, saved just for this page. 💙</p>
+      <div class="photo-grid" id="photoGrid">
+        <div class="photo"><img src="photos.jpg" alt="Our special memory"></div>
+      </div>
+      <p class="small">This picture is loaded from the file <b>photos.jpg</b> in the same GitHub folder as this website.</p>
+      <button onclick="go(4)">One last thing, Bubu… →</button>
+    </section>
+    <section class="screen">
+      <div class="mascot"><span class="bell"></span></div>
+      <h2>Three months of us. 💙</h2>
+      <p>On the 23rd, we completed three months of togetherness. Three months of learning each other, making memories, smiling, and sometimes figuring things out the hard way.</p>
+      <p>I don't want one difficult chapter to define our story. If you're ready, I'd love for us to leave these arguments behind, learn from them, and begin again with more patience and understanding.</p>
+      <div class="letter">
+        <p>My little Dora, my Bubu… please forgive me. I want my little Doru and Noddu moments back. 😭</p>
+        <p>My judge, I surrender myself! I leave my case in front of you. The final decision is yours, and I'll respect your feelings and your time.</p>
+        <p class="final">Can we start fresh, together? ❤️</p>
+      </div>
+      <p class="final">With all my love,<br>Your Saksham (Noddy) 💙</p>
+      <button class="secondary" onclick="go(0)">Read it again ↺</button>
+      <p class="small">Whatever you feel, I'll listen. You don't have to answer right away.</p>
+    </section>
+  </main>
+  <footer>Made with a soft heart, a little courage, and lots of love. 💙</footer>
+</div>
+<script>
+let current=0;const screens=[...document.querySelectorAll('.screen')];
+function go(n){screens[current].classList.remove('active');current=n;screens[current].classList.add('active');document.getElementById('bar').style.width=((n+1)*20)+'%';window.scrollTo({top:0,behavior:'smooth'});}
+</script>
+</body></html>
